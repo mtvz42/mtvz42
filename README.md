@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there!
 
 I'm a postdoctoral researcher at the Italian Institute of Technology (Genova, Italy),
 working on machine learning for atomistic simulations.
